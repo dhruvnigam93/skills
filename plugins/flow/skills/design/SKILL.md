@@ -170,14 +170,20 @@ Write the doc to the **Output** path using [templates/design-doc.md](templates/d
 
 Fix issues inline. No separate review cycle — just fix and move on.
 
+**Write the explainer.** Next to the doc, write `<doc-name>-explainer.html`: the whole design taught to a reader with very little background, every decision as a card with diagrams, real code and a running example. Rules and outline: [references/teaching-explainer.md](references/teaching-explainer.md).
+
 ### Phase 6: Sign-Off Gate
 
-Present the design doc, then ask for sign-off as one question through the question tool. If the user requests changes, revise and present again — sign-off is the only exit.
+Present the design doc and its explainer, then ask for sign-off as one question through the question tool. If the user requests changes, revise and present again — sign-off is the only exit.
 
 On sign-off:
 1. Update `status: signed-off` in the frontmatter
 2. Commit the design doc
 3. Tell the user: "Design signed off. Next step is `/plan`, which consumes this doc."
+
+## Teaching style
+
+Every explanation this skill gives — the situation before a question, a choice between designs, a walk-through of review findings, the explainer — teaches a reader with very little background: define terms, walk one small example through, quote real code with `file:line`, and draw a diagram wherever a flow, layout or comparison is involved. Full rules: [references/teaching-explainer.md](references/teaching-explainer.md).
 
 ## Asking the user
 

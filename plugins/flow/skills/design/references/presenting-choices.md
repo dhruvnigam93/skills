@@ -2,7 +2,7 @@
 
 Use this format whenever the user picks between designs: the variants of Design-It-Twice, and any Phase 2 question whose options are different designs (where a seam goes, the shape of an interface, a data layout, which module owns a piece of work). A question that only confirms a fact or a value needs no more than the question tool's option descriptions.
 
-Write for a reader who knows the repo only at a high level and has not followed this conversation. Someone who opens only this message must be able to choose. Restate what earlier answers settled instead of pointing back to them ("as agreed above").
+Write for a reader new to the project, with very little background, who has not followed this conversation, in the teaching style of [teaching-explainer.md](teaching-explainer.md): define terms, run one small example through every option, quote real code, and add a diagram of the options side by side. Someone who opens only this message must be able to choose. Restate what earlier answers settled instead of pointing back to them ("as agreed above").
 
 ## The Sections, in Order
 
